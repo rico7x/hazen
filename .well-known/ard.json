@@ -1,0 +1,17 @@
+{
+  "specVersion": "1.0",
+  "entries": [
+    {
+      "identifier": "urn:air:hazenedu.web.id:docs:llms-txt",
+      "displayName": "Hazen Edu Site Overview (llms.txt)",
+      "type": "text/markdown",
+      "url": "https://hazenedu.web.id/llms.txt",
+      "description": "Ringkasan terstruktur tentang Bimbingan Belajar dan Les Privat Hazen Edu di Bandung, mencakup Program Reguler SD-SMA, Les Privat 1-on-1, Calistung, UTBK/SNBT, platform belajar Hazen Labz, serta kontak dan lokasi.",
+      "representativeQueries": [
+        "Program belajar dan keunggulan bimbel Hazen Edu di Bandung",
+        "Informasi les privat, calistung, dan persiapan UTBK SNBT di Hazen Edu",
+        "Alamat, kontak WhatsApp, dan platform belajar Hazen Labz"
+      ]
+    }
+  ]
+}

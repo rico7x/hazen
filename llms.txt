@@ -1,0 +1,40 @@
+# Hazen Edu
+
+> Hazen Edu adalah bimbingan belajar dan les privat di Bandung untuk usia dini (Calistung), SD, SMP, SMA, hingga alumni pejuang UTBK/SNBT, dilengkapi platform belajar digital Hazen Labz.
+
+## Ringkasan
+
+- **Lokasi:** Sarijadi Blok 12 No. 80, Sarijadi, Bandung
+- **Keunggulan:**
+  - Tes Deteksi Kesulitan Belajar (DKB) sebelum kelas dimulai untuk memetakan konsep dasar yang perlu diperkuat.
+  - Pendekatan personal di kelas kecil (maksimal 8 siswa per kelas, atau 5 siswa untuk Calistung).
+  - Metode Zen Fun Learning agar suasana belajar santai, interaktif, dan tetap terarah.
+- **Misi:** Menjadikan pendidikan berkualitas dapat diakses oleh semua tingkatan siswa dengan biaya yang terjangkau.
+
+## Halaman & Bagian Utama
+
+- [Beranda Hazen Edu](https://hazenedu.web.id/) — Gambaran umum bimbingan belajar dan les privat di Bandung.
+- [Kenapa Hazen Edu?](https://hazenedu.web.id/#fitur) — Keunggulan metode DKB, kelas kecil, dan Zen Fun Learning.
+- [Program Belajar](https://hazenedu.web.id/#program-section) — Pilihan program Reguler, Les Privat, Calistung, dan UTBK/SNBT.
+- [Hazen Labz](https://hazenedu.web.id/#platform) — Platform belajar digital untuk tes minat bakat, diagnosis, latihan soal, dan try out.
+- [Tentang Kami](https://hazenedu.web.id/#tentang) — Latar belakang dan misi Hazen Edu.
+- [Testimoni Siswa](https://hazenedu.web.id/#testimoni) — Pengalaman siswa yang telah belajar bersama Hazen Edu.
+- [Kontak & Lokasi](https://hazenedu.web.id/#kontak) — Alamat di Sarijadi, Bandung dan tautan WhatsApp admin.
+
+## Program Belajar
+
+- **Program Reguler (SD - SMA):** Kelas semi-privat maks. 8 siswa per kelas. Pertemuan SD 2x/minggu, SMP & SMA 3x/minggu (90 menit/sesi). Mata pelajaran mencakup SD (Matematika, Tematik), SMP (IPA, Matematika, B. Inggris), dan SMA (Matematika, Fisika, Kimia). Fasilitas: Tes DKB awal, Modul Reguler & SMaRT, bebas konsultasi, Try Out berkala, dan laporan hasil belajar.
+- **Program Les Privat (1-on-1):** Pendampingan 1 guru untuk 1 siswa untuk jenjang SD, SMP, SMA, dan UTBK/UM (TKD & TKA). Kurikulum, jadwal, dan tempat fleksibel (termasuk opsi guru datang ke rumah), bebas pilih tutor, dilengkapi Tes DKB awal, Modul SMaRT, dan laporan perkembangan berkala.
+- **Program Calistung (Usia Dini):** Untuk anak usia prasekolah/persiapan SD & SD awal. Maks. 5 siswa per kelas, 2x/minggu (60 menit/sesi). Metode bermain (konsentrasi, sensorik, motorik), berlatih baca-tulis-hitung bertahap, serta koordinasi rutin bersama orang tua.
+- **Program UTBK / SNBT (Kelas 12 & Alumni):** Kelas terbatas maks. 8 siswa per kelas. Fokus pada pola soal SNBT terbaru, manajemen waktu, modul belajar harian & latihan soal, Try Out UTBK online dengan penilaian IRT dan laporan berkala, serta konsultasi akademik dan pemilihan jurusan PTN.
+
+## Platform Belajar Digital (Hazen Labz)
+
+- [Hazen Labz](https://hazenlabz.id) — Platform belajar digital dari Hazen Edu untuk membantu siswa menemukan jurusan yang cocok dan cara belajar efektif sesuai kepribadian.
+- [Daftar Gratis Hazen Labz](https://hazenlabz.id/register) — Pendaftaran akun gratis di hazenlabz.id.
+- **Fitur Utama:** Tes Minat Bakat (COMPASS Test), Diagnosis Belajar, Latihan Soal (TKA SD-SMA dan UTBK/SNBT), dan Try Out dengan skor terkalibrasi.
+
+## Kontak & Lokasi
+
+- [WhatsApp Admin Hazen Edu](https://wa.me/6285810797190) — Konsultasi program, jadwal, biaya, dan pendaftaran.
+- [Google Maps Hazen Edu](https://www.google.com/maps/search/?api=1&query=Hazen+Edu+Sarijadi+Blok+12+No+80+Bandung) — Sarijadi Blok 12 No. 80, Sarijadi, Bandung.
